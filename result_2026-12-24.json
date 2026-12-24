@@ -1,0 +1,309 @@
+{
+ "Cluely": {
+  "link": "https://api.v2.cluely.com/desktop-download/mac/latest.dmg",
+  "read": "2026-12-24",
+  "apps": [
+   {
+    "program": "Cluely (New)",
+    "version": "2.1.47",
+    "built_with": "Electron 40.8.0",
+    "notarized_by_apple": true,
+    "setting": {
+     "setContentProtection": {
+      "Contents/Resources/app.asar": 4
+     }
+    }
+   }
+  ]
+ },
+ "Parakeet AI": {
+  "link": "https://github.com/parakeetai/parakeetai-desktop-releases/releases/download/v3.10.130/ParakeetAI-3.10.130.dmg",
+  "read": "2026-12-24",
+  "apps": [
+   {
+    "program": "ParakeetAI",
+    "version": "3.10.130",
+    "built_with": "Electron 45.2.2",
+    "notarized_by_apple": true,
+    "setting": {
+     "setContentProtection": {
+      "Contents/Resources/app.asar": 1
+     }
+    }
+   }
+  ]
+ },
+ "Interview Coder": {
+  "link": "https://downloads.v2.interviewcoder.co/downloads/interviewcoder-arm64.dmg",
+  "read": "2026-12-24",
+  "apps": [
+   {
+    "program": "systemcontainer",
+    "version": "3.0.1",
+    "built_with": "Electron 38.0.0",
+    "notarized_by_apple": true,
+    "setting": {
+     "setContentProtection": {
+      "Contents/Resources/app.asar": 7
+     }
+    }
+   }
+  ]
+ },
+ "LockedIn AI": {
+  "link": "https://www.lockedinai.com/download/mac",
+  "read": "2026-12-24",
+  "apps": [
+   {
+    "program": "LockedIn",
+    "version": "2.0.6",
+    "built_with": "Electron 44.3.0",
+    "notarized_by_apple": true,
+    "setting": {
+     "setContentProtection": {
+      "Contents/Resources/app.asar": 8
+     }
+    }
+   }
+  ]
+ },
+ "Final Round AI": {
+  "link": "https://releases.finalroundai.com/latest/latest-x64.dmg",
+  "read": "2026-12-24",
+  "apps": [
+   {
+    "program": "Final Round",
+    "version": "3.0.16",
+    "built_with": "Electron 39.2.7",
+    "notarized_by_apple": true,
+    "setting": {
+     "setContentProtection": {
+      "Contents/Resources/app.asar": 8
+     }
+    }
+   }
+  ]
+ },
+ "Verve AI": {
+  "link": "https://download.vervecopilot.com/Verve%20AI-2.3.18-universal.dmg",
+  "read": "2026-12-24",
+  "apps": [
+   {
+    "program": "Verve AI",
+    "version": "2.3.18",
+    "built_with": "Electron 43.7.9",
+    "notarized_by_apple": true,
+    "setting": {
+     "setContentProtection": {
+      "Contents/Resources/app.asar": 5
+     }
+    }
+   }
+  ]
+ },
+ "Interview Hammer": {
+  "link": "https://assets.interviewhammer.com/InterviewHammer-3.4.6-230.dmg",
+  "read": "2026-12-24",
+  "apps": [
+   {
+    "program": "InterviewHammer",
+    "version": "3.4.6",
+    "built_with": "Flutter",
+    "notarized_by_apple": true,
+    "setting": {
+     "setSharingType": {
+      "Contents/MacOS/InterviewHammer": 3
+     }
+    }
+   }
+  ]
+ },
+ "Leetcode Wizard": {
+  "link": "https://download.leetcodewizard.io/leetcode-wizard-desktop-app-2.7.1-mac-aarch64.zip",
+  "read": "2026-12-24",
+  "apps": [
+   {
+    "program": "Leetcode Wizard",
+    "version": "2.7.1",
+    "built_with": "Electron 34.5.8",
+    "notarized_by_apple": true,
+    "setting": {
+     "setContentProtection": {
+      "Contents/Resources/app.asar": 4
+     }
+    }
+   }
+  ]
+ },
+ "InterviewMan": {
+  "link": "https://releases.interviewman.com/macos-stealth/InterviewMan-2.7.26.dmg",
+  "read": "2026-12-24",
+  "apps": [
+   {
+    "program": "InterviewMan Launcher",
+    "version": "2.7.26",
+    "built_with": "native",
+    "notarized_by_apple": true,
+    "setting": {}
+   },
+   {
+    "program": "audioanalyticsd",
+    "version": "2.7.26",
+    "built_with": "Flutter",
+    "notarized_by_apple": true,
+    "setting": {
+     "setSharingType": {
+      "Contents/MacOS/audioanalyticsd": 3
+     }
+    }
+   }
+  ]
+ },
+ "MeetAssist": {
+  "link": "https://meetassist.io/api/download/mac",
+  "read": "2026-12-24",
+  "apps": [
+   {
+    "program": "MeetAssist",
+    "version": "2.7.0",
+    "built_with": "Electron 42.4.0",
+    "notarized_by_apple": true,
+    "setting": {
+     "setContentProtection": {
+      "Contents/Resources/app.asar": 7
+     }
+    }
+   }
+  ]
+ },
+ "AceRound": {
+  "link": "https://dl.aceround.app/desktop/aceround-exam-0.3.25-macos-universal.dmg",
+  "read": "2026-12-24",
+  "apps": [
+   {
+    "program": "AceRound",
+    "version": "0.3.25",
+    "built_with": "Tauri",
+    "notarized_by_apple": true,
+    "setting": {
+     "contentProtected": {
+      "Contents/MacOS/app": 4
+     },
+     "set_content_protected": {
+      "Contents/MacOS/app": 5
+     },
+     "setSharingType": {
+      "Contents/MacOS/app": 8
+     },
+     "sharingType": {
+      "Contents/MacOS/app": 4
+     }
+    }
+   }
+  ]
+ },
+ "Linkjob AI": {
+  "link": "https://www.linkjob.ai/download/get/LinkjobAI_0.6.9_universal.dmg",
+  "read": "2026-12-24",
+  "apps": [
+   {
+    "program": "Lynccontainer",
+    "version": "0.6.9",
+    "built_with": "Tauri",
+    "notarized_by_apple": true,
+    "setting": {
+     "contentProtected": {
+      "Contents/MacOS/Lynccontainer": 4
+     },
+     "set_content_protected": {
+      "Contents/MacOS/Lynccontainer": 3
+     },
+     "setSharingType": {
+      "Contents/MacOS/Lynccontainer": 6
+     }
+    }
+   }
+  ]
+ },
+ "hCalls": {
+  "link": "https://hcalls.com/downloads/hcalls_0.1.0_universal.dmg",
+  "read": "2026-12-24",
+  "apps": [
+   {
+    "program": "hcalls",
+    "version": "0.1.0",
+    "built_with": "Tauri",
+    "notarized_by_apple": true,
+    "setting": {
+     "contentProtected": {
+      "Contents/MacOS/hcalls-desktop": 2
+     },
+     "set_content_protected": {
+      "Contents/MacOS/hcalls-desktop": 2
+     },
+     "setSharingType": {
+      "Contents/MacOS/hcalls-desktop": 2
+     }
+    }
+   }
+  ]
+ },
+ "Interview Sidekick": {
+  "link": "https://github.com/bmbroch/interview-sidekick-releases/releases/download/v0.3.19/InterviewSidekick-0.3.19-arm64-mac.dmg",
+  "read": "2026-12-24",
+  "apps": [
+   {
+    "program": "SystemAgent",
+    "version": "0.3.19",
+    "built_with": "Electron 39.2.6",
+    "notarized_by_apple": true,
+    "setting": {
+     "setContentProtection": {
+      "Contents/Resources/app.asar": 20,
+      "Contents/Resources/app.asar.unpacked/lib/event-logger.ts": 2,
+      "Contents/Resources/app.asar.unpacked/lib/support-kb.ts": 1,
+      "Contents/Resources/app.asar.unpacked/lib/hooks/useStealthHeartbeat.ts": 1
+     },
+     "NSWindowSharingNone": {
+      "Contents/Resources/app.asar": 2,
+      "Contents/Resources/app.asar.unpacked/lib/event-logger.ts": 2
+     }
+    }
+   }
+  ]
+ },
+ "Beyz AI": {
+  "link": "https://release.beyz.ai/v0.1.10/Beyz-0.1.10-arm64.dmg",
+  "read": "2026-12-24",
+  "apps": [
+   {
+    "program": "Beyz",
+    "version": "0.1.10",
+    "built_with": "Electron 41.2.0",
+    "notarized_by_apple": true,
+    "setting": {
+     "setContentProtection": {
+      "Contents/Resources/app.asar": 3
+     }
+    }
+   }
+  ]
+ },
+ "Beyz AI Screen Solver": {
+  "link": "https://release.beyz.ai/coder/v0.0.8/Beyz-Screen-Solver-0.0.8-arm64.dmg",
+  "read": "2026-12-24",
+  "apps": [
+   {
+    "program": "Beyz Screen Solver",
+    "version": "0.0.8",
+    "built_with": "Electron 41.2.0",
+    "notarized_by_apple": true,
+    "setting": {
+     "setContentProtection": {
+      "Contents/Resources/app.asar": 2
+     }
+    }
+   }
+  ]
+ }
+}

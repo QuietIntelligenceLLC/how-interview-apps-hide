@@ -1,0 +1,18 @@
+{
+ "Cluely": "https://api.v2.cluely.com/desktop-download/mac/latest.dmg?glass=bisect",
+ "Parakeet AI": "https://github.com/parakeetai/parakeetai-desktop-releases/releases/download/v3.10.130/ParakeetAI-3.10.130.dmg",
+ "Interview Coder": "https://downloads.v2.interviewcoder.co/downloads/interviewcoder-arm64.dmg",
+ "LockedIn AI": "https://www.lockedinai.com/download/mac",
+ "Final Round AI": "https://releases.finalroundai.com/latest/latest-x64.dmg",
+ "Verve AI": "https://download.vervecopilot.com/Verve%20AI-2.3.18-universal.dmg",
+ "Interview Hammer": "https://assets.interviewhammer.com/InterviewHammer-3.4.6-230.dmg",
+ "Leetcode Wizard": "https://download.leetcodewizard.io/leetcode-wizard-desktop-app-2.7.1-mac-aarch64.zip",
+ "InterviewMan": "https://releases.interviewman.com/macos-stealth/InterviewMan-2.7.26.dmg",
+ "MeetAssist": "https://meetassist.io/api/download/mac",
+ "AceRound": "https://dl.aceround.app/desktop/aceround-exam-0.3.25-macos-universal.dmg",
+ "Linkjob AI": "https://www.linkjob.ai/download/get/LinkjobAI_0.6.9_universal.dmg",
+ "hCalls": "https://hcalls.com/downloads/hcalls_0.1.0_universal.dmg",
+ "Interview Sidekick": "https://github.com/bmbroch/interview-sidekick-releases/releases/download/v0.3.19/InterviewSidekick-0.3.19-arm64-mac.dmg",
+ "Beyz AI": "https://release.beyz.ai/v0.1.10/Beyz-0.1.10-arm64.dmg",
+ "Beyz AI Screen Solver": "https://release.beyz.ai/coder/v0.0.8/Beyz-Screen-Solver-0.0.8-arm64.dmg"
+}
